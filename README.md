@@ -51,3 +51,11 @@ Papers are grouped into chapters; each entry uses its full original title. The d
 - [医学多模态与语言模型](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/04-%E5%8C%BB%E5%AD%A6%E5%A4%9A%E6%A8%A1%E6%80%81%E4%B8%8E%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B.md>)（3）
 - [医学数据与可信学习](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/05-%E5%8C%BB%E5%AD%A6%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%8F%AF%E4%BF%A1%E5%AD%A6%E4%B9%A0.md>)（12）
 - [生物医学的交叉方法](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/06-%E7%94%9F%E7%89%A9%E5%8C%BB%E5%AD%A6%E7%9A%84%E4%BA%A4%E5%8F%89%E6%96%B9%E6%B3%95.md>)（12）
+
+## Export references
+
+Create a UTF-8 RIS file from selected paper IDs in reading order. Omit the IDs to export the entire catalog. Each record includes its title, source link and research domains. The catalog year and evidence level are saved as a note.
+
+```sh
+python export_ris.py P010 P016 --output reading.ris
+```
